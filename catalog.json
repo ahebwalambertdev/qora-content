@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T20:19:45Z",
+  "updated_at": "2026-12-25T20:21:08Z",
   "default_hosts": "Brian and Natasha",
   "curriculum_url": "https://raw.githubusercontent.com/ahebwalambertdev/qora-content/main/books/book_curriculum.json",
-  "curriculum_sha256": "c35372d9c390d940c5418c0bff6d2bd7e470d005ac8b4524466c59d3ebebcbe8",
+  "curriculum_sha256": "bb2ab0ebe768becbbe0e171fa52d48ff20fbb2807f151f301dceddb5286be62d",
   "episodes": [
     {
       "id": "ep_zero_to_one",
