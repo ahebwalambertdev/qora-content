@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-25T20:19:45Z",
+  "default_hosts": "Brian and Natasha",
+  "curriculum_url": "https://raw.githubusercontent.com/ahebwalambertdev/qora-content/main/books/book_curriculum.json",
+  "curriculum_sha256": "c35372d9c390d940c5418c0bff6d2bd7e470d005ac8b4524466c59d3ebebcbe8",
+  "episodes": [
+    {
+      "id": "ep_zero_to_one",
+      "title": "Why Competition Is a Trap",
+      "book_title": "Zero to One",
+      "author": "Peter Thiel",
+      "hosts": "Brian and Natasha",
+      "duration_seconds": 319,
+      "size_bytes": 2550764,
+      "sha256": "aa2008504b395a0c126dd77a3b5255543dfe68f9fea753f6e7238b82918334d2",
+      "script_sha256": "4b8c78074e91bb1b24020b8904ab8edde586c4da23fee739d643e0c2e9442894",
+      "audio_url": "https://raw.githubusercontent.com/ahebwalambertdev/qora-content/main/audio/01_zero_to_one.mp3",
+      "bundled_asset": "audio_mp3/01_zero_to_one.mp3"
+    },
+    {
+      "id": "ep_personal_mba",
+      "title": "The 5 Parts of Every Business",
+      "book_title": "The Personal MBA",
+      "author": "Josh Kaufman",
+      "hosts": "Brian and Natasha",
+      "duration_seconds": 299,
+      "size_bytes": 2394668,
+      "sha256": "3a716c3f92670c05a1b08f404cebb0b3fb38e03f285d81eab8613351f5476ad7",
+      "script_sha256": "cd75d8b790a8ebb02988d98fb2c79fff3f7bc1d730f8a8d9ddfbe29f4dbb61ee",
+      "audio_url": "https://raw.githubusercontent.com/ahebwalambertdev/qora-content/main/audio/02_personal_mba.mp3",
+      "bundled_asset": "audio_mp3/02_personal_mba.mp3"
+    },
+    {
+      "id": "ep_michael_porter",
+      "title": "How Strategy Protects Margins",
+      "book_title": "Understanding Michael Porter",
+      "author": "Joan Magretta",
+      "hosts": "Brian and Natasha",
+      "duration_seconds": 283,
+      "size_bytes": 2263532,
+      "sha256": "f6cbdb782ba03e5c0a78ffa44af78318e312bb88157e0d133266510a1b84c07c",
+      "script_sha256": "b0ba01b364623536bed5645569332a006a8e89bdb11e9bfcaa5992a6d7ece053",
+      "audio_url": "https://raw.githubusercontent.com/ahebwalambertdev/qora-content/main/audio/03_michael_porter.mp3",
+      "bundled_asset": "audio_mp3/03_michael_porter.mp3"
+    },
+    {
+      "id": "ep_hard_things",
+      "title": "Surviving The Struggle",
+      "book_title": "The Hard Thing About Hard Things",
+      "author": "Ben Horowitz",
+      "hosts": "Brian and Natasha",
+      "duration_seconds": 261,
+      "size_bytes": 2084780,
+      "sha256": "006ac337c3738a035bfae4c308f10be2c6254e307bfb88142f93b077264dc1ca",
+      "script_sha256": "66e75f2b2727085804a0402c6ab8416647b885991d8838bfd9d351db2309a040",
+      "audio_url": "https://raw.githubusercontent.com/ahebwalambertdev/qora-content/main/audio/04_hard_things.mp3",
+      "bundled_asset": "audio_mp3/04_hard_things.mp3"
+    }
+  ]
+}
